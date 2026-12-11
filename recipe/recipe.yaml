@@ -58,7 +58,7 @@ tests:
 about:
   homepage: https://openlineage.io/
   repository: https://github.com/OpenLineage/openlineage
-  documentaion: https://openlineage.io/docs
+  documentation: https://openlineage.io/docs
   license: Apache-2.0
   license_file: LICENSE
   summary: OpenLineage Python Client
