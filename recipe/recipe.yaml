@@ -2,11 +2,10 @@
 schema_version: 1
 
 context:
-  name: openlineage-python
   version: "1.56.0"
 
 package:
-  name: ${{ name|lower }}
+  name: openlineage-python
   version: ${{ version }}
 
 source:
@@ -14,7 +13,7 @@ source:
   sha256: ea096eee2e99e51410dcc034032b0c380a54392cb69aa84589d9d76516c84807
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     - cd client/python
@@ -55,11 +54,18 @@ tests:
     script:
       - ol-generate-code --help
 
+
 about:
-  homepage: https://github.com/OpenLineage/OpenLineage
-  summary: OpenLineage Python Client
+  homepage: https://openlineage.io/
+  repository: https://github.com/OpenLineage/openlineage
+  documentaion: https://openlineage.io/docs
   license: Apache-2.0
   license_file: LICENSE
+  summary: OpenLineage Python Client
+  description: |
+    OpenLineage Python Client - OpenLineage is an open platform for collection and analysis of data lineage. 
+    It tracks metadata about datasets, jobs, and runs, giving users the information required to identify the root cause of complex issues and understand the impact of changes. 
+    OpenLineage contains an open standard for lineage data collection, libraries for common languages, and integrations with data pipeline tools.
 
 extra:
   recipe-maintainers:
