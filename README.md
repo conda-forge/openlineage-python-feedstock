@@ -3,11 +3,19 @@ About openlineage-python-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/openlineage-python-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/OpenLineage/OpenLineage
+Home: https://openlineage.io/
 
 Package license: Apache-2.0
 
 Summary: OpenLineage Python Client
+
+Development: https://github.com/OpenLineage/openlineage
+
+Documentation: https://openlineage.io/docs
+
+OpenLineage Python Client - OpenLineage is an open platform for collection and analysis of data lineage. 
+It tracks metadata about datasets, jobs, and runs, giving users the information required to identify the root cause of complex issues and understand the impact of changes. 
+OpenLineage contains an open standard for lineage data collection, libraries for common languages, and integrations with data pipeline tools.
 
 Current build status
 ====================
